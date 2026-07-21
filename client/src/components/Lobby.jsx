@@ -12,7 +12,7 @@ export default function Lobby({ onCreateRoom, onJoinRoom, error, pendingRoomId }
         <h1 className="mb-1 text-center font-display text-2xl font-bold tracking-tight text-ink">
           🕵️ Quién es Quién
         </h1>
-        <p className="mb-6 text-center font-hand text-2xl text-ink/70">Aventura Polaroid</p>
+        <p className="mb-6 text-center font-hand text-2xl text-ink/70">GuessWho</p>
 
         <label className="mb-1 block font-display text-sm font-medium text-ink/80">Tu nombre</label>
         <input
