@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-display text-ink;
+    background-color: #f3e4cf;
+    background-image:
+      radial-gradient(circle at 6% 12%, rgba(58, 47, 40, 0.05) 0, transparent 3%),
+      radial-gradient(circle at 92% 18%, rgba(58, 47, 40, 0.05) 0, transparent 3%),
+      radial-gradient(circle at 15% 85%, rgba(58, 47, 40, 0.05) 0, transparent 3%),
+      radial-gradient(circle at 85% 90%, rgba(58, 47, 40, 0.05) 0, transparent 3%),
+      radial-gradient(rgba(58, 47, 40, 0.09) 1px, transparent 1.2px);
+    background-size: auto, auto, auto, auto, 26px 26px;
+  }
+}
+
+@layer utilities {
+  .perspective {
+    perspective: 1200px;
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .backface-hidden {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+  .rotate-y-180 {
+    transform: rotateY(180deg);
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: rgba(58, 47, 40, 0.25);
+    border-radius: 999px;
+  }
+}
